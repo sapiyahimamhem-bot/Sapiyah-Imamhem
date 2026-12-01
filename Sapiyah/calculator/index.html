@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="calculator">
+      
+        <div class="display">
+         
+            <div id="mode">DEG</div>
+
+            <input type="text" id="display" value="0" readonly>
+        </div>
+
+        <div class="buttons">
+    
+            <button class="mode" onclick="changeMode()">DEG</button>
+            <button class="function" onclick="addValue('sin(')">sin</button>
+            <button class="function" onclick="addValue('cos(')">cos</button>
+            <button class="function" onclick="addValue('tan(')">tan</button>
+            <button class="function" onclick="addValue('sqrt(')">√</button>
+
+            <button class="function" onclick="addValue('log(')">log</button>
+            <button class="function" onclick="addValue('ln(')">ln</button>
+            <button class="function" onclick="addValue('^')">xʸ</button>
+            <button class="function" onclick="addValue('^2')">x²</button>
+            <button class="function" onclick="addValue('!')">!</button>
+
+            <button onclick="addValue('(')">(</button>
+            <button onclick="addValue(')')">)</button>
+            <button onclick="addValue('π')">π</button>
+            <button onclick="addValue('e')">e</button>
+            <button class="clear" onclick="clearDisplay()">AC</button>
+
+            <button onclick="addValue('7')">7</button>
+            <button onclick="addValue('8')">8</button>
+            <button onclick="addValue('9')">9</button>
+            <button class="operator" onclick="addValue('/')">÷</button>
+            <button onclick="deleteValue()">DEL</button>
+
+            <button onclick="addValue('4')">4</button>
+            <button onclick="addValue('5')">5</button>
+            <button onclick="addValue('6')">6</button>
+            <button class="operator" onclick="addValue('*')">×</button>
+            <button onclick="addValue('%')">%</button>
+
+            <button onclick="addValue('1')">1</button>
+            <button onclick="addValue('2')">2</button>
+            <button onclick="addValue('3')">3</button>
+            <button class="operator" onclick="addValue('-')">−</button>
+            <button onclick="addValue('.')">.</button>
+
+            <button onclick="addValue('0')">0</button>
+            <button onclick="addValue('00')">00</button>
+            <button onclick="addValue('Ans')">Ans</button>
+            <button class="operator" onclick="addValue('+')">+</button>
+            <button class="equal" onclick="calculate()">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
