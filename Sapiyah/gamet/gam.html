@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Flutter Land</title>
+
+<link rel="stylesheet"
+      href="style.css">
+
+</head>
+
+<body>
+
+<div id="game">
+
+<div class="sun"></div>
+
+<div class="cloud cloud1"></div>
+<div class="cloud cloud2"></div>
+
+<!-- คะแนน -->
+<div id="score">
+
+    <div>
+        🦋 คะแนน
+        <strong id="scoreNumber">0</strong>
+    </div>
+
+    <div>
+        🏆 สูงสุด
+        <strong id="highScoreNumber">0</strong>
+    </div>
+
+</div>
+
+
+<!-- ผีเสื้อ -->
+<div id="player">
+
+    <div class="butterfly">
+
+        <div class="wing wing-top-left">
+            <span></span>
+        </div>
+
+        <div class="wing wing-bottom-left">
+            <span></span>
+        </div>
+
+        <div class="wing wing-top-right">
+            <span></span>
+        </div>
+
+        <div class="wing wing-bottom-right">
+            <span></span>
+        </div>
+
+        <div class="body">
+            <div class="eye"></div>
+        </div>
+
+        <div class="antenna leftAntenna"></div>
+        <div class="antenna rightAntenna"></div>
+
+    </div>
+
+</div>
+
+
+<!-- สิ่งกีดขวาง -->
+<div id="buildings"></div>
+
+
+<!-- พื้น -->
+<div class="ground">
+
+    <div class="grass grass1"></div>
+    <div class="grass grass2"></div>
+    <div class="grass grass3"></div>
+
+</div>
+
+
+<!-- หน้าเริ่มเกม -->
+<div id="startScreen" class="screen">
+
+    <div class="startButterfly">
+        🦋
+    </div>
+
+    <h1>
+        Flutter Land
+    </h1>
+
+    <p>
+        ดินแดนผีเสื้อ
+    </p>
+    <p>
+        (เล่นถึง100แต้ม โปรดมารับ1จุ๊บกับคนเขียนโค้ด)
+    </p>
+
+    <div class="instruction">
+        <span>ENTER</span>
+        เริ่มเกม
+    </div>
+
+    <div class="instruction">
+        <span>SPACE</span>
+        บินขึ้น
+    </div>
+
+    <div class="instruction">
+        <span>SHIFT</span>
+        หยุดเกม
+    </div>
+
+    <div class="startHighScore">
+        🏆 คะแนนสูงสุด:
+        <strong id="startHighScore">0</strong>
+    </div>
+
+    <button id="startButton">
+        เริ่มเกม
+    </button>
+
+</div>
+
+
+<!-- หน้าหยุดเกม -->
+<div id="pauseScreen"
+     class="screen"
+     style="display:none;">
+
+    <div class="pauseIcon">
+        ⏸️
+    </div>
+
+    <h1>
+        เกมหยุดชั่วคราว
+    </h1>
+
+    <p>
+        กด SPACE เพื่อเล่นต่อ
+    </p>
+
+    <button id="resumeButton">
+        ▶ เล่นต่อ
+    </button>
+
+</div>
+
+
+<!-- Game Over -->
+<div id="gameOverScreen"
+     class="screen"
+     style="display:none;">
+
+    <div class="gameOverButterfly">
+        🦋
+    </div>
+
+    <h1>
+        Game Over
+    </h1>
+
+    <p>
+        คะแนนของคุณ
+    </p>
+
+    <strong id="finalScore">
+        0
+    </strong>
+
+    <p>
+        🏆 คะแนนสูงสุด
+    </p>
+
+    <strong id="finalHighScore">
+        0
+    </strong>
+
+    <p id="newRecord"
+       style="display:none;">
+        🎉 สถิติใหม่!
+    </p>
+
+    <p>
+        กด ENTER เพื่อเล่นอีกครั้ง
+    </p>
+
+    <button id="restartButton">
+        เล่นอีกครั้ง
+    </button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
